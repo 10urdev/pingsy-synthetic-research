@@ -1,0 +1,24 @@
+﻿BÖLÜM 1: VARYANT ÖZETİ VE SKORLAR,,,,,,
+Varyant,Adet,Oran (%),Click Intent Ort.,Click Std,Trust Score Ort.,Trust Std
+A: Oyun / Ping Spike,14,%46.7,4.00,0.39,3.07,0.47
+B: ISS / Kanıt,5,%16.7,3.80,0.45,2.60,0.55
+C: Mobil / Kalabalık Ağ,4,%13.3,4.00,0.00,3.50,0.58
+NONE: Hiçbiri / Tıklamam,7,%23.3,1.00,0.00,1.29,0.49
+GENEL,30,%100.0,3.27,1.31,2.63,0.93
+
+BÖLÜM 2: SEGMENT BAZLI KIRILIM,,,,,,
+Segment,A,B,C,NONE,Toplam,
+yurt_oyuncu,8 (%80),1 (%10),0 (%0),1 (%10),10,
+ev_oyuncu,6 (%75),2 (%25),0 (%0),0 (%0),8,
+mobil_calisan,0 (%0),2 (%33),4 (%67),0 (%0),6,
+anti_persona,0 (%0),0 (%0),0 (%0),6 (%100),6,
+
+BÖLÜM 3: YÖNETİCİ ÖZETİ,"Kullanıcılar, Pingsy'nin standart hız testi sitelerinin makyajlanmış bir versiyonu olmasından, teknik terimlerin karmaşıklığından ve oyun içi gerçek UDP/jitter verilerini doğru yansıtıp yansıtmayacağından şüphe duymaktadır. Ürünün başarılı olması için şeffaf teknik altyapısını kanıtlaması, karmaşık terimleri eyleme dönüştürülebilir net tavsiyelere (örn: mobil veriye geç/geçme) çevirmesi ve gereksiz veri toplama endişelerini gidermesi gerekmektedir.",,,,,
+
+BÖLÜM 4: EN SIK TEKRAR EDEN 5 ANA İTİRAZ TEMASI,,,,,,
+Sıra,İtiraz Teması,Tahmini Kişi,İlgili Personalar,Özet,Örnek İtiraz,Pingsy İçin Aksiyon Önerisi
+1,Sıradan Hız Testi Klonu Endişesi,8,"P02, P05, P09, P11, P13, P22, P23, P25","Kullanıcılar Pingsy'nin mevcut hız testi sitelerinden farklı olmadığını, arkasında gerçek traceroute/mtr veya derinlemesine ağ teşhisi barındırmayan süslü web arayüzleri olduğunu düşünüyor.",Yine süslü laflarla milleti kandıran boş bir hız testi sitesidir diye şüpheleniyorum.,Açılış sayfasında ve arayüzde standart HTTP yerine gerçek UDP/ICMP paket testleri ve MTR verilerini canlı olarak şeffaf bir şekilde görselleştirin.
+2,Teknik Karmaşa ve Aksiyon Eksikliği,7,"P03, P04, P10, P16, P17, P29, P30",Jitter veya paket kaybı gibi terimlerin ne anlama geldiğini bilmeyen veya bilse bile sorunun kaynağını görmek yerine 'şimdi oyun oynanır mı / sorun nasıl çözülür' sorusunun net yanıtını arayan kullanıcılar var.,Bana direkt şimdi maç atılır mı atılmaz mı onu söylemesi lazım.,Teknik grafikleri arka planda tutarak kullanıcıya doğrudan 'Şu an oyun oynayabilirsin' veya 'Mobil veriye geç' gibi ikili net tavsiye mekanizmaları (traffic light system) ekleyin.
+3,"Güvenilirlik, Gizlilik ve Kaynak Tüketimi Şüphesi",6,"P08, P12, P15, P18, P21, P28","Bilinmeyen araçların arka planda gereksiz kaynak harcamasından, gizli ücretler çıkarmasından veya kullanıcı verilerini toplamasından çekinen şüpheci bir kitle bulunuyor.","Bilinmeyen her araç veri toplamak için bir tuzaktır, kendi router loglarım varken dışarıdan bir siteye asla güvenmem.","Gizlilik politikasını ve veri toplamadığınızı (no-log) ön yüzde açıkça vurgulayın; hafif, tarayıcıyı yormayan ve reklamsız bir deneyim sunun."
+4,Anlık ve Dinamik Ağ Koşullarına Güvensizlik,5,"P01, P06, P20, P24, P26","Yurt, kafe veya plazalardaki anlık yoğunluk değişimlerinde ve route oynamalarında uygulamanın doğru zamanda doğru yönlendirmeyi yapabileceğinden emin olunamıyor.",KYK Wi-Fi yüzünden anlık ping sıçraması yaşadığımda bu uygulamanın bana gerçekten telefonun mobil verisine geçmem gerektiğini doğru zamanda söyleyip söyleyemeyeceğinden şüpheliyim.,Anlık dalgalanmaları yakalayan eşik tabanlı akıllı bildirimler ve anlık uyarı mekanizmaları geliştirin.
+5,İSS veya Kurum Nezdinde Geçersizlik,4,"P07, P14, P19, P27",İSS'lere veya yurt yönetimlerine sunulabilecek resmi ve kabul edilebilir nitelikte raporlar sunmadığı sürece bu aracın sadece geçici bir oyuncak olarak kalacağı düşünülüyor.,"Yurt yönetimine gittiğimde adamlar speedtest çıktısı istiyor, bu yeni aracın raporunu resmi olarak ciddiye alacaklarından şüpheliyim.","İSS'lere ve teknik destek birimlerine sunulabilecek, detaylı hata logları içeren 'Resmi Destek Raporu' indirme özelliği ekleyin."
